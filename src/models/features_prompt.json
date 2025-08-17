@@ -1,0 +1,16 @@
+{
+    "name": null,
+    "input_variables": [
+        "format_instructions",
+        "input"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "\nYou are an expert text analyzer.\nGiven the following input text, extract features and return **only** a valid JSON object that strictly matches the schema below.\nDo NOT include any explanations, comments, or markdown code fences (```).\nDo NOT add any text outside the JSON.\n\nJSON Schema:\n{format_instructions}\n\nInput text:\n{input}\n",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}
